@@ -1,14 +1,3 @@
-## 📝 Step 0: The run-down
-These steps will explain the below in more detail, but here's the basics of what you'll need:
-
-* **Somewhere to host the server.** This can be any computer that stays powered on, like your personal PC, a Raspberry Pi, or a server from somewhere like DigitalOcean.
-* **Some additional software.** Python3 and FFmpeg are the only two you'll need outside of the Python packages.
-* **A Discord application registered for your bot.** This is also free, but requires a few important steps.
-* **Optional: a Git client.** This is isn't needed for the bot to run, but it allows quick and easy updates. If you don't know what this means, don't sweat it.
-
-##Where to next?
-Once you've taken stock of the above, use the sidebar on the right, or the table of contents below, to move to the next step in the process.
-
 # 🖥️ Step 1: Set up the server
 First off, we need to prepare the server that will be running your instance of JukeBot. We'll be installing the Python runtime and the FFmpeg library. JukeBot is written with Python 3 in mind, so if you already have Python 2 installed, you'll need to install Python 3 alongside it.
 
