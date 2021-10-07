@@ -12,9 +12,9 @@ These steps will explain the below in more detail, but here's the basics of what
 ## Where to next?
 Once you've taken stock of the above, use the sidebar on the right, or the table of contents below, to move to the next step in the process.
 
-1. **[Set up the server](Quickstart-Step1)**
-2. **[Download the code](Quickstart-Step2)**
-3. **[Register a Discord app](Quickstart-Step3)**
-4. **[Invite the bot](Quickstart-Step4)**
-5. **[Set up the bot](Quickstart-Step5)**
-6. **[Install Python packages](Quickstart-Step6)**
+1. **[Set up the server](Quickstart-Step-1)**
+2. **[Download the code](Quickstart-Step-2)**
+3. **[Register a Discord app](Quickstart-Step-3)**
+4. **[Invite the bot](Quickstart-Step-4)**
+5. **[Set up the bot](Quickstart-Step-5)**
+6. **[Install Python packages](Quickstart-Step-6)**
