@@ -7,6 +7,7 @@
 * Extract the contents of this .zip file to `Jukebot/`. The folder should now look something like this:
 ```
     JukeBot/
+    │
     ├─ bot.py (this is the main bot file)
     ├─ config.EXAMPLES.py (this is where your JukeBot's settings are kept)
     ├─ embed_dialogs.py
