@@ -9,29 +9,12 @@ These steps will explain the below in more detail, but here's the basics of what
 * **A Discord application registered for your bot.** This is also free, but requires a few important steps.
 * **Optional: a Git client.** This is isn't needed for the bot to run, but it allows quick and easy updates. If you don't know what this means, don't sweat it.
 
-## 🖥️ Step 1: Set up the server
-First off, we need to prepare the server that will be running your instance of JukeBot.
+##Where to next?
+Once you've taken stock of the above, use the sidebar on the right, or the table of contents below, to move to the next step in the process.
 
-### Step 1a: Install Python
-Lorem ipsm dolor sit amet consectetur adipiscing elit.
-
-### Step 1b: Download FFmpeg
-Lorem ipsm dolor sit amet consectetur adipiscing elit.
-
-## ⏬ Step 2: Download the code
-Lorem ipsm dolor sit amet consectetur adipiscing elit.
-
-## 👩🏻‍💻 Step 3: Register a Discord app
-Lorem ipsm dolor sit amet consectetur adipiscing elit.
-
-## 👩🏻‍💻 Step 4: Invite the bot
-Lorem ipsm dolor sit amet consectetur adipiscing elit.
-
-## 🛠️ Step 5: Set up the bot
-Lorem ipsm dolor sit amet consectetur adipiscing elit.
-
-### Step 5a: Install Python packages
-Lorem ipsm dolor sit amet consectetur adipiscing elit.
-
-### Step 5b: Edit config.py
-Lorem ipsm dolor sit amet consectetur adipiscing elit.
+1. **[Set up the server](Quickstart-Step1)**
+2. **[Download the code](Quickstart-Step2)**
+3. **[Register a Discord app](Quickstart-Step3)**
+4. **[Invite the bot](Quickstart-Step4)**
+5. **[Set up the bot](Quickstart-Step5)**
+6. **[Install Python packages](Quickstart-Step6)**
