@@ -32,6 +32,7 @@ Once we've installed Python, we can test that it functions correctly. These step
 ## Step 1b: Download FFmpeg
 Downloading FFmpeg is much easier and is fairly similar across OSes. You'll be downloading a .ZIP file and extracting one single file to the folder on your PC/server that your bot will live in.
 1. Click on the link to download the FFmpeg .zip for your OS:
+
 | OS      |  Download link                                           | Instructions                                                                     |
 | ------- | -------------------------------------------------------- | -------------------------------------------------------------------------------- |
 | Windows | [Link](https://www.gyan.dev/ffmpeg/builds/)              | Scroll down to **release builds** and download **ffmpeg-release-essentials.zip** |
