@@ -3,6 +3,6 @@
 This wiki aims to be the central repository for guides, links, and FAQs. Take a look around!
 
 ## Useful pages
-Quickstart
-Links
-FAQs
+* Quickstart
+* Links
+* FAQs
