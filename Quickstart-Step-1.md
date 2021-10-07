@@ -1,6 +1,3 @@
-Quickstart
-==========
-
 ## 📝 Step 0: The run-down
 These steps will explain the below in more detail, but here's the basics of what you'll need:
 
