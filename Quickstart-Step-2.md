@@ -22,4 +22,4 @@
 
 This looks a little confusing, but it'll all make sense soon! All you need to worry about is `bot.py`, which is the file you'll run when you start up JukeBot, and `config.py`, which is where you'll keep some settings for JukeBot.
 
-# Next step: Register a Discord app
+# [Next step: Register a Discord app](Quickstart-Step-3)
